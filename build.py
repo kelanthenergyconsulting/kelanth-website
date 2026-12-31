@@ -107,7 +107,7 @@ pages['how-we-work'] = h
 K = C['contact']
 areas = ''.join(f'<option>{e(s["title"])}</option>' for s in SV) + '<option>Other</option>'
 h = head(K['title'], K['description'], 'contact')
-h += phero('Contact', K['heading'], K['intro'], K['hero_image']) + f'''<section class="s"><div class="wrap two top"><form id="enq" aria-label="Enquiry form">
+h += phero('Contact', K['heading'], K['intro'], K['hero_image']) + f'''<section class="s"><div class="wrap two top"><form id="enq" name="enquiry" method="POST" action="/contact.html" data-netlify="true" netlify-honeypot="_honey" aria-label="Enquiry form"><input type="hidden" name="form-name" value="enquiry">
 <div><label for="n">Name</label><input id="n" name="name" required autocomplete="name"></div>
 <div><label for="o">Organization</label><input id="o" name="org" autocomplete="organization"></div>
 <div><label for="e">Email</label><input id="e" name="email" type="email" required autocomplete="email"></div>
