@@ -32,7 +32,7 @@ NAV = [('services','Services'),('industries','Industries'),('about','About'),('h
 def head(title, desc, cur):
     links = ''.join(f'<a href="{k}.html"{" aria-current=page" if k==cur else ""}>{t}</a>' for k,t in NAV)
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{a(title)}</title><meta name="description" content="{a(desc)}"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0c2237">
+<title>{a(title)}</title><meta name="description" content="{a(desc)}"><meta name="theme-color" content="#0c2237">
 <link rel="icon" href="assets/favicon.ico"><link rel="preload" href="fonts/serif-400.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap"><a class="logo" href="index.html" aria-label="KELANTH home"><img class="lw" src="assets/kelanth-horizontal-white.svg" alt="{NAME}"><img class="lc" src="assets/kelanth-horizontal-color.svg" alt="" aria-hidden="true"></a>
