@@ -23,12 +23,42 @@
     "industries_heading": "Across the sector, *not one fuel*"
   },
   "services": [
-    {"title": "Business & operational consulting", "text": "Strategy, operating models, processes and organization, with advice you can act on the following week.", "image": "img/planning.jpg", "tag": ""},
-    {"title": "Project coordination", "text": "Planning, scheduling and keeping every party moving the same way, from scope to delivery.", "image": "img/site-team.jpg", "tag": ""},
-    {"title": "Procurement & supply-chain support", "text": "Sourcing, vendor identification, bid coordination and supply-chain planning.", "image": "img/substation.jpg", "tag": ""},
-    {"title": "Industry research", "text": "Market, competitor and opportunity research, turned into findings you can use.", "image": "img/plant-blue.jpg", "tag": ""},
-    {"title": "Market development", "text": "Support for businesses entering or growing in energy markets, including international ones.", "image": "img/offshore-wind.jpg", "tag": ""},
-    {"title": "Training", "text": "Non-regulated business and industry training for teams and partners.", "image": "img/meeting.jpg", "tag": "Subject to confirmed operational readiness"}
+    {
+      "title": "Business & operational consulting",
+      "text": "Strategy, operating models, processes and organization, with advice you can act on the following week.",
+      "image": "img/planning.jpg",
+      "tag": ""
+    },
+    {
+      "title": "Project coordination",
+      "text": "Planning, scheduling and keeping every party moving the same way, from scope to delivery.",
+      "image": "img/site-team.jpg",
+      "tag": ""
+    },
+    {
+      "title": "Procurement & supply-chain support",
+      "text": "Sourcing, vendor identification, bid coordination and supply-chain planning.",
+      "image": "img/substation.jpg",
+      "tag": ""
+    },
+    {
+      "title": "Industry research",
+      "text": "Market, competitor and opportunity research, turned into findings you can use.",
+      "image": "img/plant-blue.jpg",
+      "tag": ""
+    },
+    {
+      "title": "Market development",
+      "text": "Support for businesses entering or growing in energy markets, including international ones.",
+      "image": "img/offshore-wind.jpg",
+      "tag": ""
+    },
+    {
+      "title": "Training",
+      "text": "Non-regulated business and industry training for teams and partners.",
+      "image": "img/meeting.jpg",
+      "tag": "Subject to confirmed operational readiness"
+    }
   ],
   "services_page": {
     "title": "Services | KELANTH",
@@ -40,11 +70,31 @@
     "cta_image": "img/pylon-dusk.jpg"
   },
   "industries": [
-    {"title": "Oil & gas", "text": "Business, procurement and project coordination support for operators and their suppliers.", "image": "img/refinery-night.jpg"},
-    {"title": "Utilities", "text": "Research and market development for organizations serving utility needs.", "image": "img/pylon-dusk.jpg"},
-    {"title": "Industrial energy", "text": "Help for industrial businesses managing energy supply, sourcing and operations.", "image": "img/substation.jpg"},
-    {"title": "Technology", "text": "Helping technology providers understand and approach energy markets.", "image": "img/plant-blue.jpg"},
-    {"title": "Emerging energy", "text": "Research into new energy opportunities as the sector shifts.", "image": "img/offshore-wind.jpg"}
+    {
+      "title": "Oil & gas",
+      "text": "Business, procurement and project coordination support for operators and their suppliers.",
+      "image": "img/refinery-night.jpg"
+    },
+    {
+      "title": "Utilities",
+      "text": "Research and market development for organizations serving utility needs.",
+      "image": "img/pylon-dusk.jpg"
+    },
+    {
+      "title": "Industrial energy",
+      "text": "Help for industrial businesses managing energy supply, sourcing and operations.",
+      "image": "img/substation.jpg"
+    },
+    {
+      "title": "Technology",
+      "text": "Helping technology providers understand and approach energy markets.",
+      "image": "img/plant-blue.jpg"
+    },
+    {
+      "title": "Emerging energy",
+      "text": "Research into new energy opportunities as the sector shifts.",
+      "image": "img/offshore-wind.jpg"
+    }
   ],
   "industries_page": {
     "title": "Industries | KELANTH",
@@ -56,11 +106,26 @@
     "cta_image": "img/solar.jpg"
   },
   "process": [
-    {"title": "Enquiry", "text": "Tell us what you are working on. Keep it general; please do not send confidential technical or personal details yet."},
-    {"title": "Scope review", "text": "We read it properly, then tell you honestly whether and how we can help, including what we cannot do."},
-    {"title": "Proposal", "text": "A written proposal with scope, approach, timing and fees, for your approval."},
-    {"title": "Delivery", "text": "Once agreed, we coordinate the work with you and the other parties, with regular updates."},
-    {"title": "Follow-up", "text": "We review the outcome together and talk about what comes next, if anything."}
+    {
+      "title": "Enquiry",
+      "text": "Tell us what you are working on. Keep it general; please do not send confidential technical or personal details yet."
+    },
+    {
+      "title": "Scope review",
+      "text": "We read it properly, then tell you honestly whether and how we can help, including what we cannot do."
+    },
+    {
+      "title": "Proposal",
+      "text": "A written proposal with scope, approach, timing and fees, for your approval."
+    },
+    {
+      "title": "Delivery",
+      "text": "Once agreed, we coordinate the work with you and the other parties, with regular updates."
+    },
+    {
+      "title": "Follow-up",
+      "text": "We review the outcome together and talk about what comes next, if anything."
+    }
   ],
   "process_page": {
     "title": "How We Work | KELANTH",
@@ -83,15 +148,33 @@
     "purpose_p2": "KELANTH is a federally incorporated Canadian company. Energy is our field; oil and gas is the professional specialty of our founder.",
     "values_heading": "How we want to be *judged*",
     "values": [
-      {"title": "Clarity", "text": "Plain language, clear scope, clear next steps."},
-      {"title": "Integrity", "text": "We say what we can deliver, and what we cannot."},
-      {"title": "Practicality", "text": "Recommendations a team can actually act on."}
+      {
+        "title": "Clarity",
+        "text": "Plain language, clear scope, clear next steps."
+      },
+      {
+        "title": "Integrity",
+        "text": "We say what we can deliver, and what we cannot."
+      },
+      {
+        "title": "Practicality",
+        "text": "Recommendations a team can actually act on."
+      }
     ],
     "expect_heading": "What you can *expect*",
     "expect": [
-      {"title": "A plain-language scope.", "text": "You know what is included before work begins."},
-      {"title": "Honest limits.", "text": "If something is outside what we can properly deliver, we say so."},
-      {"title": "One point of contact.", "text": "Coordination across consulting, procurement and delivery, handled together."}
+      {
+        "title": "A plain-language scope.",
+        "text": "You know what is included before work begins."
+      },
+      {
+        "title": "Honest limits.",
+        "text": "If something is outside what we can properly deliver, we say so."
+      },
+      {
+        "title": "One point of contact.",
+        "text": "Coordination across consulting, procurement and delivery, handled together."
+      }
     ],
     "expect_image": "img/solar.jpg",
     "cta_image": "img/solar.jpg"
@@ -108,13 +191,13 @@
   "privacy": {
     "title": "Privacy | KELANTH",
     "heading": "Privacy *notice*",
-    "intro": "Placeholder text, pending legal review.",
-    "body": "**Draft placeholder.** This page will be replaced with a privacy notice approved by KELANTH management and reviewed against applicable Canadian privacy law before launch.\n\n## What we intend to collect\n\nOnly what you choose to send in an enquiry (name, organization, email, message), used only to reply to you."
+    "intro": "How we handle information you send us. Last updated 31 December 2026.",
+    "body": "KELANTH Energy Consulting & Integrated Solutions Inc. (\"KELANTH\", \"we\", \"us\") is a federally incorporated Canadian company. This notice explains what information we collect through this website and how we use it.\n\n## What we collect\n\nOnly what you choose to send through the enquiry form or by email: your name, organization, email address, area of interest and your message. Please keep enquiries general and do not send confidential technical information, government identification, or financial details.\n\n## How we use it\n\nWe use your details only to read and reply to your enquiry and, if you ask us to, to prepare a proposal. We do not sell your information and we do not use it for advertising.\n\n## Who handles it\n\nEnquiry form messages are passed through a form-handling service (FormSubmit) and delivered to our admin mailbox. Our website is hosted by Netlify. These providers process data only to deliver the service. They may store or process information outside Canada, so some of your information may be subject to the laws of other countries.\n\n## Cookies and tracking\n\nThis website does not use advertising cookies or analytics trackers.\n\n## Keeping and correcting your information\n\nWe keep enquiry emails only as long as needed to respond and to keep a reasonable business record. You can ask us to see, correct or delete the information we hold about you by emailing us at the address below.\n\nQuestions about this notice? Use the contact details below."
   },
   "terms": {
     "title": "Terms | KELANTH",
     "heading": "Terms of *use*",
-    "intro": "Placeholder text, pending legal review.",
-    "body": "**Draft placeholder.** Final website terms will be provided and approved by KELANTH management.\n\n## Service limitations\n\nKELANTH provides business and operational consulting and related support. KELANTH is not a licensed engineering firm and does not offer regulated professional engineering services. Information on this site is general and is not professional engineering, legal or financial advice. Services described as subject to operational readiness are not yet available."
+    "intro": "The rules for using this website. Last updated 31 December 2026.",
+    "body": "These terms apply to your use of this website, operated by KELANTH Energy Consulting & Integrated Solutions Inc. (\"KELANTH\"). By using the site you agree to them.\n\n## What KELANTH does\n\nKELANTH provides business and operational consulting and related support to organizations in the energy sector. KELANTH is not a licensed engineering firm and does not offer regulated professional engineering services.\n\n## General information only\n\nInformation on this website is general. It is not professional engineering, legal, financial or investment advice and should not be relied on as such. A relationship with KELANTH begins only when we agree a written scope and terms with you.\n\n## Services\n\nServices described as subject to operational readiness are planned and are not yet available. Industries and organizations mentioned are markets we aim to serve. They do not imply any existing contract, customer or partnership.\n\n## Enquiries\n\nSending an enquiry does not create a contract. Please do not include confidential or sensitive information in an enquiry.\n\n## Content and links\n\nThe text, logo and design of this website belong to KELANTH or are used under licence. Please do not copy them without permission. We are not responsible for the content of other websites we may link to.\n\n## Liability\n\nWe take care to keep this site accurate and available, but it is provided as is, without warranties. To the extent the law allows, KELANTH is not liable for loss arising from your use of the site.\n\n## Governing law\n\nThese terms are governed by the laws of Ontario and the federal laws of Canada that apply there.\n\n## Contact\n\nadmin@kelanthenergyconsulting.com"
   }
 }
