@@ -1,0 +1,120 @@
+{
+  "company": {
+    "legal_name": "KELANTH Energy Consulting & Integrated Solutions Inc.",
+    "email": "admin@kelanthenergyconsulting.com",
+    "footer_cta": "Have an energy project to think through?",
+    "footer_cta_link": "Talk to us",
+    "disclaimer": "A federally incorporated Canadian company. KELANTH provides business and operational consulting and related support. It is not a licensed engineering firm and does not offer regulated professional engineering services. Some services on this site are planned and will be offered only once operational readiness is confirmed. Industries and organizations mentioned are markets we aim to serve and do not imply any existing contract, customer or partnership.",
+    "button_text": "Discuss Your Energy Business Needs",
+    "cta_heading": "Let's talk about *your* energy business."
+  },
+  "home": {
+    "title": "KELANTH | Energy Consulting & Integrated Solutions",
+    "description": "Canadian energy-sector business consulting and integrated solutions: consulting, project coordination, procurement support, research and market development.",
+    "hero_image": "img/hero-powerlines.jpg",
+    "kicker": "Energy consulting & integrated solutions",
+    "heading": "Practical thinking for the *energy* business.",
+    "lead": "KELANTH is a Canadian consultancy that helps energy companies, suppliers and technology providers plan the work, coordinate it, and take it to market.",
+    "who_heading": "One team for the *whole* energy chain, from the first question to the delivered work.",
+    "who_p1": "Energy is a broad field, and so are the problems in it. KELANTH works with utilities, industrial energy users, suppliers and technology partners. Our founder's own specialty is oil and gas, and that depth shapes how we look at everything else.",
+    "who_p2": "We keep the scope clear, the advice practical and the promises honest.",
+    "not_text": "KELANTH is a business consultancy. We are not a licensed engineering firm and we do not provide regulated engineering services.",
+    "services_heading": "Six ways we *help*",
+    "industries_heading": "Across the sector, *not one fuel*"
+  },
+  "services": [
+    {"title": "Business & operational consulting", "text": "Strategy, operating models, processes and organization, with advice you can act on the following week.", "image": "img/planning.jpg", "tag": ""},
+    {"title": "Project coordination", "text": "Planning, scheduling and keeping every party moving the same way, from scope to delivery.", "image": "img/site-team.jpg", "tag": ""},
+    {"title": "Procurement & supply-chain support", "text": "Sourcing, vendor identification, bid coordination and supply-chain planning.", "image": "img/substation.jpg", "tag": ""},
+    {"title": "Industry research", "text": "Market, competitor and opportunity research, turned into findings you can use.", "image": "img/plant-blue.jpg", "tag": ""},
+    {"title": "Market development", "text": "Support for businesses entering or growing in energy markets, including international ones.", "image": "img/offshore-wind.jpg", "tag": ""},
+    {"title": "Training", "text": "Non-regulated business and industry training for teams and partners.", "image": "img/meeting.jpg", "tag": "Subject to confirmed operational readiness"}
+  ],
+  "services_page": {
+    "title": "Services | KELANTH",
+    "description": "Business consulting, project coordination, procurement and supply-chain support, industry research, market development and training.",
+    "hero_image": "img/planning.jpg",
+    "heading": "What we *do*",
+    "intro": "Business and operational support for energy-sector organizations.",
+    "note": "Services marked as subject to operational readiness are planned, not yet offered. KELANTH does not provide regulated professional engineering services.",
+    "cta_image": "img/pylon-dusk.jpg"
+  },
+  "industries": [
+    {"title": "Oil & gas", "text": "Business, procurement and project coordination support for operators and their suppliers.", "image": "img/refinery-night.jpg"},
+    {"title": "Utilities", "text": "Research and market development for organizations serving utility needs.", "image": "img/pylon-dusk.jpg"},
+    {"title": "Industrial energy", "text": "Help for industrial businesses managing energy supply, sourcing and operations.", "image": "img/substation.jpg"},
+    {"title": "Technology", "text": "Helping technology providers understand and approach energy markets.", "image": "img/plant-blue.jpg"},
+    {"title": "Emerging energy", "text": "Research into new energy opportunities as the sector shifts.", "image": "img/offshore-wind.jpg"}
+  ],
+  "industries_page": {
+    "title": "Industries | KELANTH",
+    "description": "Oil and gas, utilities, industrial energy, technology and emerging energy.",
+    "hero_image": "img/refinery-night.jpg",
+    "heading": "The sectors we *support*",
+    "intro": "Our approach works across the energy value chain.",
+    "note": "These are the markets we aim to serve. They do not imply any existing contract, customer or partnership.",
+    "cta_image": "img/solar.jpg"
+  },
+  "process": [
+    {"title": "Enquiry", "text": "Tell us what you are working on. Keep it general; please do not send confidential technical or personal details yet."},
+    {"title": "Scope review", "text": "We read it properly, then tell you honestly whether and how we can help, including what we cannot do."},
+    {"title": "Proposal", "text": "A written proposal with scope, approach, timing and fees, for your approval."},
+    {"title": "Delivery", "text": "Once agreed, we coordinate the work with you and the other parties, with regular updates."},
+    {"title": "Follow-up", "text": "We review the outcome together and talk about what comes next, if anything."}
+  ],
+  "process_page": {
+    "title": "How We Work | KELANTH",
+    "description": "Our five-step process: enquiry, scope review, proposal, delivery and follow-up.",
+    "hero_image": "img/site-team.jpg",
+    "heading": "A clear path from *enquiry* to results",
+    "intro": "You know the scope before work begins.",
+    "note": "We only take on work we can properly deliver. Services subject to operational readiness are confirmed during scope review.",
+    "cta_image": "img/plant-blue.jpg"
+  },
+  "about": {
+    "title": "About | KELANTH",
+    "description": "About KELANTH Energy Consulting & Integrated Solutions Inc.",
+    "hero_image": "img/offshore-wind.jpg",
+    "heading": "Energy expertise, *applied*",
+    "intro": "A Canadian consultancy for the energy sector.",
+    "purpose_image": "img/meeting.jpg",
+    "purpose_heading": "Help energy businesses make clear decisions, then *deliver* them.",
+    "purpose_p1": "We combine business consulting with project coordination, procurement support and market development, so clients deal with one coordinated team instead of four separate ones.",
+    "purpose_p2": "KELANTH is a federally incorporated Canadian company. Energy is our field; oil and gas is the professional specialty of our founder.",
+    "values_heading": "How we want to be *judged*",
+    "values": [
+      {"title": "Clarity", "text": "Plain language, clear scope, clear next steps."},
+      {"title": "Integrity", "text": "We say what we can deliver, and what we cannot."},
+      {"title": "Practicality", "text": "Recommendations a team can actually act on."}
+    ],
+    "expect_heading": "What you can *expect*",
+    "expect": [
+      {"title": "A plain-language scope.", "text": "You know what is included before work begins."},
+      {"title": "Honest limits.", "text": "If something is outside what we can properly deliver, we say so."},
+      {"title": "One point of contact.", "text": "Coordination across consulting, procurement and delivery, handled together."}
+    ],
+    "expect_image": "img/solar.jpg",
+    "cta_image": "img/solar.jpg"
+  },
+  "contact": {
+    "title": "Contact | KELANTH",
+    "description": "Contact KELANTH Energy Consulting & Integrated Solutions Inc.",
+    "hero_image": "img/pylon-dusk.jpg",
+    "heading": "Discuss your energy *business* needs",
+    "intro": "Send a short enquiry. We reply by email.",
+    "form_hint": "Keep it general. Please do not include confidential technical information, personal identification or financial details.",
+    "privacy_line": "We use your details only to answer your enquiry. See the"
+  },
+  "privacy": {
+    "title": "Privacy | KELANTH",
+    "heading": "Privacy *notice*",
+    "intro": "Placeholder text, pending legal review.",
+    "body": "**Draft placeholder.** This page will be replaced with a privacy notice approved by KELANTH management and reviewed against applicable Canadian privacy law before launch.\n\n## What we intend to collect\n\nOnly what you choose to send in an enquiry (name, organization, email, message), used only to reply to you."
+  },
+  "terms": {
+    "title": "Terms | KELANTH",
+    "heading": "Terms of *use*",
+    "intro": "Placeholder text, pending legal review.",
+    "body": "**Draft placeholder.** Final website terms will be provided and approved by KELANTH management.\n\n## Service limitations\n\nKELANTH provides business and operational consulting and related support. KELANTH is not a licensed engineering firm and does not offer regulated professional engineering services. Information on this site is general and is not professional engineering, legal or financial advice. Services described as subject to operational readiness are not yet available."
+  }
+}
