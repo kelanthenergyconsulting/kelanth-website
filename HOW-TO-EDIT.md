@@ -17,7 +17,7 @@ Tips
 ## One-time setup (done by the account owner)
 1. The site lives in the private GitHub repository `kelanthenergyconsulting/kelanth-website` and is published by Netlify (account admin@kelanthenergyconsulting.com). Every change saved to the `main` branch rebuilds the site.
 2. Editor login uses GitHub. Each editor needs a free GitHub account and must be added under the repository: Settings > Collaborators (write access).
-3. To switch on the `/admin` login: create a GitHub OAuth App (GitHub > Settings > Developer settings > OAuth Apps; callback URL `https://api.netlify.com/auth/done`), then paste its Client ID and Secret into Netlify > Project configuration > Access & security > OAuth. The owner does this step; keep the secret private.
+3. To switch on the `/admin` login: create a GitHub OAuth App (GitHub > Settings > Developer settings > OAuth Apps) with callback URL `https://kelanth-website.netlify.app/api/callback`. Then in Netlify > Project configuration > Environment variables add `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` (mark the secret as secret). The helper code is in `netlify/functions`. The owner does this step; keep the secret private.
 4. Domain: add only A / CNAME records at the registrar. Do not change nameservers, MX, SPF or other mail records.
 5. Remove the `noindex` tag (in `build.py`) only when management approves the launch.
 
