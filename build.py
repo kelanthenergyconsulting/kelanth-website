@@ -113,7 +113,7 @@ h += phero('Contact', K['heading'], K['intro'], K['hero_image']) + f'''<section 
 <div><label for="e">Email</label><input id="e" name="email" type="email" required autocomplete="email"></div>
 <div><label for="a">Area of interest</label><select id="a" name="area">{areas}</select></div>
 <div><label for="m">How can we help?</label><textarea id="m" name="msg" required></textarea><p class="hint">{e(K['form_hint'])}</p></div>
-<div><button class="btn" type="submit">Send enquiry</button><p class="hint">This opens your email app with the message ready to send to {EM}.</p></div></form>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0"><div><button class="btn" type="submit">Send enquiry</button><p class="hint fmsg" role="status" aria-live="polite"></p></div></form>
 <div class="contact-d"><p class="k d">Email</p><p class="big"><a href="mailto:{EM}">{EM}</a></p><p class="body" style="color:var(--mut);max-width:420px">{e(K['privacy_line'])} <a href="privacy.html">privacy notice</a>.</p></div></div></section>''' + FOOT
 pages['contact'] = h
 
