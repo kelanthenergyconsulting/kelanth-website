@@ -20,7 +20,7 @@ fields=[
  O('privacy','Privacy page',[S('title','Browser tab title'),S('heading','Heading'),S('intro','Line under the heading'),T('body','Page text (## for headings, **bold**)')]),
  O('terms','Terms page',[S('title','Browser tab title'),S('heading','Heading'),S('intro','Line under the heading'),T('body','Page text (## for headings, **bold**)')]),
 ]
-cfg=dict(backend=dict(name='git-gateway',branch='main'),media_folder='img',public_folder='img',site_url='/',
+cfg=dict(backend=dict(name='github',repo='kelanthenergyconsulting/kelanth-website',branch='main',base_url='https://api.netlify.com',auth_endpoint='auth'),media_folder='img',public_folder='img',site_url='/',
  collections=[dict(label='Website',name='site',files=[dict(label='Website text and photos',name='site',file='content/site.json',format='json',fields=fields)])])
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'config.yml'),'w',encoding='utf8').write(yaml.safe_dump(cfg,sort_keys=False,allow_unicode=True,width=200))
 print('config.yml written')
