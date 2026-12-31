@@ -1,0 +1,334 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: img
+public_folder: img
+site_url: /
+collections:
+- label: Website
+  name: site
+  files:
+  - label: Website text and photos
+    name: site
+    file: content/site.json
+    format: json
+    fields:
+    - label: Company, footer and buttons
+      name: company
+      widget: object
+      collapsed: true
+      fields:
+      - label: Legal name
+        name: legal_name
+        widget: string
+      - label: Public email
+        name: email
+        widget: string
+      - label: Footer headline
+        name: footer_cta
+        widget: string
+      - label: Footer link text
+        name: footer_cta_link
+        widget: string
+      - label: Main button text
+        name: button_text
+        widget: string
+      - label: Banner heading (*stars* highlight a word)
+        name: cta_heading
+        widget: string
+      - label: Footer legal line (keep the not-an-engineering-firm wording)
+        name: disclaimer
+        widget: text
+    - label: Home page
+      name: home
+      widget: object
+      collapsed: true
+      fields:
+      - label: Browser tab title
+        name: title
+        widget: string
+      - label: Short description
+        name: description
+        widget: text
+      - label: Top photo
+        name: hero_image
+        widget: image
+        required: false
+      - label: Small line above heading
+        name: kicker
+        widget: string
+      - label: Main heading
+        name: heading
+        widget: string
+      - label: Intro paragraph
+        name: lead
+        widget: text
+      - label: 'Who we are: heading'
+        name: who_heading
+        widget: string
+      - label: 'Who we are: paragraph 1'
+        name: who_p1
+        widget: text
+      - label: 'Who we are: paragraph 2'
+        name: who_p2
+        widget: text
+      - label: What we are not
+        name: not_text
+        widget: text
+      - label: Services heading
+        name: services_heading
+        widget: string
+      - label: Industries heading
+        name: industries_heading
+        widget: string
+    - label: Services (home and services page)
+      name: services
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Name
+        name: title
+        widget: string
+      - label: Description
+        name: text
+        widget: text
+      - label: Photo
+        name: image
+        widget: image
+        required: false
+      - label: Small note, e.g. subject to readiness (leave empty if none)
+        name: tag
+        widget: string
+    - label: Services page
+      name: services_page
+      widget: object
+      collapsed: true
+      fields:
+      - label: Browser tab title
+        name: title
+        widget: string
+      - label: Short description (search/preview)
+        name: description
+        widget: text
+      - label: Top photo
+        name: hero_image
+        widget: image
+        required: false
+      - label: Main heading (put *stars* around a word to highlight it)
+        name: heading
+        widget: string
+      - label: Line under the heading
+        name: intro
+        widget: string
+      - &id001
+        label: Note near the bottom
+        name: note
+        widget: text
+      - &id002
+        label: Bottom banner photo
+        name: cta_image
+        widget: image
+        required: false
+    - label: Industries
+      name: industries
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Name
+        name: title
+        widget: string
+      - label: Description
+        name: text
+        widget: text
+      - label: Photo
+        name: image
+        widget: image
+        required: false
+    - label: Industries page
+      name: industries_page
+      widget: object
+      collapsed: true
+      fields:
+      - label: Browser tab title
+        name: title
+        widget: string
+      - label: Short description (search/preview)
+        name: description
+        widget: text
+      - label: Top photo
+        name: hero_image
+        widget: image
+        required: false
+      - label: Main heading (put *stars* around a word to highlight it)
+        name: heading
+        widget: string
+      - label: Line under the heading
+        name: intro
+        widget: string
+      - *id001
+      - *id002
+    - label: 'How we work: steps'
+      name: process
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Step name
+        name: title
+        widget: string
+      - label: Description
+        name: text
+        widget: text
+    - label: How we work page
+      name: process_page
+      widget: object
+      collapsed: true
+      fields:
+      - label: Browser tab title
+        name: title
+        widget: string
+      - label: Short description (search/preview)
+        name: description
+        widget: text
+      - label: Top photo
+        name: hero_image
+        widget: image
+        required: false
+      - label: Main heading (put *stars* around a word to highlight it)
+        name: heading
+        widget: string
+      - label: Line under the heading
+        name: intro
+        widget: string
+      - *id001
+      - *id002
+    - label: About page
+      name: about
+      widget: object
+      collapsed: true
+      fields:
+      - label: Browser tab title
+        name: title
+        widget: string
+      - label: Short description
+        name: description
+        widget: text
+      - label: Top photo
+        name: hero_image
+        widget: image
+        required: false
+      - label: Main heading
+        name: heading
+        widget: string
+      - label: Line under the heading
+        name: intro
+        widget: string
+      - label: Purpose photo
+        name: purpose_image
+        widget: image
+        required: false
+      - label: Purpose heading
+        name: purpose_heading
+        widget: string
+      - label: Purpose paragraph 1
+        name: purpose_p1
+        widget: text
+      - label: Purpose paragraph 2
+        name: purpose_p2
+        widget: text
+      - label: Values heading
+        name: values_heading
+        widget: string
+      - label: Values
+        name: values
+        widget: list
+        summary: '{{fields.title}}'
+        fields:
+        - label: Name
+          name: title
+          widget: string
+        - label: Text
+          name: text
+          widget: text
+      - label: 'What you can expect: heading'
+        name: expect_heading
+        widget: string
+      - label: 'What you can expect: items'
+        name: expect
+        widget: list
+        summary: '{{fields.title}}'
+        fields:
+        - label: Bold lead-in
+          name: title
+          widget: string
+        - label: Text
+          name: text
+          widget: text
+      - label: Photo beside it
+        name: expect_image
+        widget: image
+        required: false
+      - label: Bottom banner photo
+        name: cta_image
+        widget: image
+        required: false
+    - label: Contact page
+      name: contact
+      widget: object
+      collapsed: true
+      fields:
+      - label: Browser tab title
+        name: title
+        widget: string
+      - label: Short description (search/preview)
+        name: description
+        widget: text
+      - label: Top photo
+        name: hero_image
+        widget: image
+        required: false
+      - label: Main heading (put *stars* around a word to highlight it)
+        name: heading
+        widget: string
+      - label: Line under the heading
+        name: intro
+        widget: string
+      - label: Hint under the message box
+        name: form_hint
+        widget: text
+      - label: Privacy line
+        name: privacy_line
+        widget: string
+    - label: Privacy page
+      name: privacy
+      widget: object
+      collapsed: true
+      fields:
+      - label: Browser tab title
+        name: title
+        widget: string
+      - label: Heading
+        name: heading
+        widget: string
+      - label: Line under the heading
+        name: intro
+        widget: string
+      - label: Page text (## for headings, **bold**)
+        name: body
+        widget: text
+    - label: Terms page
+      name: terms
+      widget: object
+      collapsed: true
+      fields:
+      - label: Browser tab title
+        name: title
+        widget: string
+      - label: Heading
+        name: heading
+        widget: string
+      - label: Line under the heading
+        name: intro
+        widget: string
+      - label: Page text (## for headings, **bold**)
+        name: body
+        widget: text
