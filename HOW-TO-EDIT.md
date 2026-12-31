@@ -14,13 +14,12 @@ Tips
 - Keep the "not a licensed engineering firm" wording in the footer and on the Terms page.
 - Management approval is needed before any change goes live.
 
-## One-time setup (done by the account owner, with help)
-1. Put the `website` folder in a private GitHub repository owned by KELANTH.
-2. Create a free Netlify account owned by KELANTH and import that repository. Build command `python build.py`, publish folder `.` (already set in `netlify.toml`).
-3. In Netlify: Site settings > Identity > Enable. Registration: Invite only. Then Services > Git Gateway > Enable.
-4. Invite the people who may edit, by email.
-5. Domain: add only A / CNAME records at the registrar. Do not change nameservers, MX, SPF or other mail records.
-6. Remove the `noindex` tag (in `build.py`) only when management approves the launch.
+## One-time setup (done by the account owner)
+1. The site lives in the private GitHub repository `kelanthenergyconsulting/kelanth-website` and is published by Netlify (account admin@kelanthenergyconsulting.com). Every change saved to the `main` branch rebuilds the site.
+2. Editor login uses GitHub. Each editor needs a free GitHub account and must be added under the repository: Settings > Collaborators (write access).
+3. To switch on the `/admin` login: create a GitHub OAuth App (GitHub > Settings > Developer settings > OAuth Apps; callback URL `https://api.netlify.com/auth/done`), then paste its Client ID and Secret into Netlify > Project configuration > Access & security > OAuth. The owner does this step; keep the secret private.
+4. Domain: add only A / CNAME records at the registrar. Do not change nameservers, MX, SPF or other mail records.
+5. Remove the `noindex` tag (in `build.py`) only when management approves the launch.
 
 ## If the editor ever stops working
 Text lives in `content/site.json`; photos in `img/`. Edit the file, run `python build.py`, and upload. Nothing else is needed.
