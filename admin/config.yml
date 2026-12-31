@@ -2,8 +2,8 @@ backend:
   name: github
   repo: kelanthenergyconsulting/kelanth-website
   branch: main
-  base_url: https://api.netlify.com
-  auth_endpoint: auth
+  base_url: https://kelanth-website.netlify.app
+  auth_endpoint: api/auth
 media_folder: img
 public_folder: img
 site_url: /
